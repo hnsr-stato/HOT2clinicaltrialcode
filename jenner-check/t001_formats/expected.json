@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-13T06:27:00Z",
+  "_captured_run_id": "r_f9235c870e6a4f98b17c7addbaa2fc33",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT hla_cat defined (5 ranges).",
+    "NOTE: FORMAT function defined (6 ranges).",
+    "NOTE: FORMAT dgf_cat defined (3 ranges).",
+    "NOTE: FORMAT DBDDCDNRPrand defined (3 ranges)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

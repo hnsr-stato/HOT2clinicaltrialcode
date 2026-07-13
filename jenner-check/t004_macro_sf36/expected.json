@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-13T06:32:00Z",
+  "_captured_run_id": "r_fac1d72076cc4c789ae9d8c776ddf520",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 12 rows from DATALINES.",
+    "NOTE: Wrote sf36_scored_bl (12 rows, 11 columns).",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

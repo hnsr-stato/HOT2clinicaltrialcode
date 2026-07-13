@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-13T06:29:00Z",
+  "_captured_run_id": "r_a25364b7c5064ade83dd03798dbed6b1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC TRANSPOSE data=Derived_dgf"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
