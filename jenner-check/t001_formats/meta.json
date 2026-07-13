@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_formats",
+  "source_file": "Backup/Formats.sas",
+  "source_blob_sha": "0693c56b93cbefa747833ac13095a85e73389c1e",
+  "source_commit": "3ec408b2c6b2f557623db8a4c3979e3fd6579b12",
+  "notes": "The self-contained PROC FORMAT value block that defines the trial's 11 coded formats (hla_cat, age_bin/cat, function, dgf_cat, immediate_funt, site, timepfmt, mini_age, mini_NRP, DBDDCDNRPrand). Only edit: format library redirected from the external Z:\\...\\04_Formats libname to WORK; added a PROC FORMAT FMTLIB step to display the compiled definitions. No data needed."
+}

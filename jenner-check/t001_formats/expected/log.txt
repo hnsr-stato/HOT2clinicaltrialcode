@@ -1,0 +1,18 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT hla_cat defined (5 ranges).
+NOTE: FORMAT age_bin defined (2 ranges).
+NOTE: FORMAT age_cat defined (3 ranges).
+NOTE: FORMAT function defined (6 ranges).
+NOTE: FORMAT dgf_cat defined (3 ranges).
+NOTE: FORMAT immediate_funt defined (3 ranges).
+NOTE: FORMAT site defined (2 ranges).
+NOTE: FORMAT timepfmt defined (3 ranges).
+NOTE: FORMAT mini_age defined (2 ranges).
+NOTE: FORMAT mini_NRP defined (3 ranges).
+NOTE: FORMAT DBDDCDNRPrand defined (3 ranges).
+NOTE: PROC FORMAT library=WORK
+
+

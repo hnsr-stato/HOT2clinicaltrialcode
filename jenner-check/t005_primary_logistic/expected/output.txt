@@ -1,0 +1,64 @@
+-------------------
+| assess |        |
+|--------|        |
+|   1    |  ALL   |
+|--------+--------|
+|      24|      24|
+-------------------
+
+                                     
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+             Response Profile              
+  Probability modeled is derived_dgf='1'   
+
+Ordered Value  derived_dgf  Total Frequency
+-------------  -----------  ---------------
+            1  0                         12
+            2  1                         12
+
+       Class Level Information        
+
+Class                 Levels  Values  
+------------------  --------  --------
+derived_dgf                2  0 1     
+allocatedtreatment         2  1 2     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: derived_dgf
+
+Criterion     Value
+---------  --------
+AIC          34.553
+-2 Log L     30.553
+SC           36.909
+
+                Analysis of Maximum Likelihood Estimates                 
+
+Parameter           Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------------  --------  --------------  ---------------  ----------
+Intercept             0.6931          0.6124           1.2812      0.2577
+allocatedtreatment   -1.3863          0.8660           2.5624      0.1094
+
+                          Odds Ratio Estimates                          
+
+Effect              Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+------------------  --------------  -----------------  -----------------
+allocatedtreatment           0.250              0.046              1.365
+
+
+            EFFECT  ODDSRATIOEST       LOWERCL       UPPERCL
+------------------  ------------  ------------  ------------
+allocatedtreatment          0.25  0.0457907597  1.3649041959
+
+            Effect  OddsRatioEst       LowerCL       UpperCL  WaldChiSq  ProbChiSq
+------------------  ------------  ------------  ------------  ---------  ---------
+allocatedtreatment          0.25  0.0457907597  1.3649041959          .          .
+
+

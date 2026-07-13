@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_sf36",
+  "source_file": "Backup/Macros/SF-36 macro.sas",
+  "source_blob_sha": "9289186e95e19a7780f0fb22f602e48f7c637204",
+  "source_commit": "3ec408b2c6b2f557623db8a4c3979e3fd6579b12",
+  "notes": "The %SF36 macro: standard SF-36 health-survey scoring (rename 36 items -> code out-of-range to missing -> reverse-code and rescale to 0-100 via DO OVER arrays -> build 8 subscales with MEAN/N -> NEMC physical/mental composite z-scores and T-scores). Reproduced verbatim. Exercised with %SF36(sf36_baseline, sf36_scored_bl, bl, baseline). autoexec supplies a 12-participant mock SF-36 response dataset with the timepoint-suffixed item columns the macro renames. No edits to the macro body."
+}

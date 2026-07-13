@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_primary_logistic",
+  "source_file": "Backup/Primary analysis/5. Primary analysis.sas",
+  "source_blob_sha": "341a6e32e469d6a93bf0c8f7e953ca404fda1706",
+  "source_commit": "3ec408b2c6b2f557623db8a4c3979e3fd6579b12",
+  "notes": "The primary-outcome core of '5. Primary analysis.sas': PROC TABULATE assessment cross-tab, PROC LOGISTIC of derived_dgf on allocatedtreatment with ODS OUTPUT (oddsratios=p1, parameterestimates=p2, ClassFreq=p3), then the odds-ratio/p-value merge into the primary table. autoexec supplies %let treat/efficacy/dataset and a 24-row mock 'efficacy' dataset standing in for derived.hot2_efficacy. Edits: the external 'results' libref output was redirected to a WORK dataset (results_primary_table); the display-only SIMPLE option was dropped from the PROC LOGISTIC statement. The fitted model, ODS OUTPUT tables, and merge are unchanged."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_cat",
+  "source_file": "Backup/Macros/Macros for table construction.sas",
+  "source_blob_sha": "ac4132dbc73ef1b78ff5c60aa0c747d360a69870",
+  "source_commit": "3ec408b2c6b2f557623db8a4c3979e3fd6579b12",
+  "notes": "The %cat categorical-table macro (PROC FREQ outpct -> n(%) derivation -> PROC TRANSPOSE to put treatment groups in columns -> merge with overall). Reproduced verbatim. Exercised with the same call shape as '5. Primary analysis.sas' (%cat on Derived_dgf by allocatedtreatment). autoexec supplies %let treat/%let dataset and a 20-row mock 'efficacy' dataset standing in for derived.hot2_efficacy. No edits to the macro body."
+}
